@@ -1,3 +1,5 @@
+//Clase que implementar Multimedia con los metodos
+//grabar y reproducir
 public class Cancion implements Multimedia {
 
     @Override
